@@ -1,0 +1,895 @@
+/* =====================================================
+   GLOBAL RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+    background:#050505;
+
+    color:white;
+
+    line-height:1.8;
+
+}
+
+/* =====================================================
+   ROOT COLORS
+===================================================== */
+
+:root{
+
+    --pink:#ff4f8b;
+
+    --red:#ff1744;
+
+    --gold:#ffd166;
+
+    --black:#050505;
+
+    --glass:rgba(255,255,255,.08);
+
+    --glassBorder:rgba(255,255,255,.15);
+
+    --shadow:0 15px 45px rgba(0,0,0,.45);
+
+}
+
+/* =====================================================
+   BACKGROUND
+===================================================== */
+
+body{
+
+background:
+
+radial-gradient(circle at top left,#ff2d75 0%,transparent 35%),
+
+radial-gradient(circle at bottom right,#ff003c 0%,transparent 30%),
+
+linear-gradient(140deg,#090909,#161616,#080808);
+
+min-height:100vh;
+
+}
+
+/* =====================================================
+   TYPOGRAPHY
+===================================================== */
+
+h1,h2,h3{
+
+font-family:'Cinzel',serif;
+
+letter-spacing:1px;
+
+}
+
+h1{
+
+font-size:4rem;
+
+color:var(--gold);
+
+}
+
+h2{
+
+font-size:2.4rem;
+
+margin-bottom:25px;
+
+}
+
+p{
+
+font-size:1.1rem;
+
+opacity:.95;
+
+}
+
+/* =====================================================
+   LOADER
+===================================================== */
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#050505;
+
+z-index:99999;
+
+transition:1s;
+
+}
+
+.loader-content{
+
+text-align:center;
+
+}
+
+.loader-content h1{
+
+font-size:5rem;
+
+animation:pulse 2s infinite;
+
+}
+
+.loader-content h2{
+
+margin-top:15px;
+
+color:white;
+
+}
+
+.loader-content p{
+
+margin-top:15px;
+
+color:#bbb;
+
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:40px;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero-overlay{
+
+width:min(900px,100%);
+
+background:var(--glass);
+
+border:1px solid var(--glassBorder);
+
+backdrop-filter:blur(18px);
+
+padding:70px;
+
+border-radius:35px;
+
+box-shadow:var(--shadow);
+
+}
+
+.hero h3{
+
+color:var(--pink);
+
+font-size:1.3rem;
+
+text-transform:uppercase;
+
+margin-bottom:15px;
+
+}
+
+.hero h1{
+
+margin-bottom:20px;
+
+text-shadow:0 0 30px rgba(255,209,102,.4);
+
+}
+
+.hero h2{
+
+color:white;
+
+font-size:2rem;
+
+margin-bottom:25px;
+
+}
+
+.hero p{
+
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+button{
+
+padding:18px 45px;
+
+border:none;
+
+cursor:pointer;
+
+font-size:1rem;
+
+font-weight:600;
+
+border-radius:100px;
+
+background:linear-gradient(45deg,var(--pink),var(--red));
+
+color:white;
+
+transition:.4s;
+
+box-shadow:0 15px 40px rgba(255,20,80,.4);
+
+}
+
+button:hover{
+
+transform:translateY(-8px) scale(1.04);
+
+box-shadow:0 25px 60px rgba(255,20,80,.6);
+
+}
+
+/* =====================================================
+   COMMON SECTION
+===================================================== */
+
+section{
+
+padding:120px 8%;
+
+position:relative;
+
+}
+
+section h2{
+
+text-align:center;
+
+margin-bottom:70px;
+
+}
+
+/* =====================================================
+   GLASS CARD
+===================================================== */
+
+.wish-card,
+.letter-box,
+.page{
+
+background:var(--glass);
+
+border:1px solid var(--glassBorder);
+
+backdrop-filter:blur(18px);
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:var(--shadow);
+
+}
+
+/* =====================================================
+   STORYBOOK
+===================================================== */
+
+.storybook{
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.book{
+
+width:100%;
+
+max-width:950px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:35px;
+
+}
+
+.page{
+
+transition:.5s;
+
+}
+
+.page:hover{
+
+transform:translateY(-8px);
+
+}
+
+/* =====================================================
+   GALLERY
+===================================================== */
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.gallery-grid img{
+
+width:100%;
+
+height:340px;
+
+object-fit:cover;
+
+border-radius:25px;
+
+transition:.5s;
+
+box-shadow:var(--shadow);
+
+}
+
+.gallery-grid img:hover{
+
+transform:scale(1.05) rotate(-2deg);
+
+}
+
+/* =====================================================
+   WISHES
+===================================================== */
+
+.wishes{
+
+display:flex;
+
+flex-direction:column;
+
+gap:30px;
+
+}
+
+.wish-card{
+
+font-size:1.1rem;
+
+transition:.4s;
+
+}
+
+.wish-card:hover{
+
+transform:translateY(-6px);
+
+border-color:var(--gold);
+
+}
+
+/* =====================================================
+   QUOTES
+===================================================== */
+
+blockquote{
+
+max-width:850px;
+
+margin:40px auto;
+
+font-size:1.5rem;
+
+font-style:italic;
+
+text-align:center;
+
+color:#fff;
+
+}
+/* =====================================================
+   GIFT SECTION
+===================================================== */
+
+.gift-section{
+    text-align:center;
+}
+
+#giftBox{
+    width:220px;
+    height:220px;
+    margin:50px auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:7rem;
+    cursor:pointer;
+    border-radius:35px;
+    background:linear-gradient(145deg,#ff4f8b,#ff1744);
+    box-shadow:
+        0 20px 50px rgba(255,23,68,.45),
+        inset 0 0 30px rgba(255,255,255,.15);
+    transition:.5s;
+    user-select:none;
+}
+
+#giftBox:hover{
+    transform:
+        translateY(-15px)
+        rotate(-5deg)
+        scale(1.08);
+}
+
+#giftBox.open{
+    animation:giftOpen 1.2s forwards;
+}
+
+.gift-section p{
+    margin-top:20px;
+    color:#ffd166;
+    font-size:1.1rem;
+}
+
+/* =====================================================
+   CAKE
+===================================================== */
+
+.cake-section{
+    text-align:center;
+}
+
+#cake{
+    width:220px;
+    height:220px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:7rem;
+    cursor:pointer;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(12px);
+    transition:.5s;
+    box-shadow:0 15px 40px rgba(255,209,102,.25);
+}
+
+#cake:hover{
+    transform:scale(1.1);
+}
+
+#cake.blow{
+    animation:blowCandle 1s ease forwards;
+}
+
+.cake-section p{
+    margin-top:20px;
+}
+
+/* =====================================================
+   LETTER
+===================================================== */
+
+.letter{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.letter-box{
+
+    max-width:900px;
+
+    font-size:1.15rem;
+
+    line-height:2.2;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.letter-box::before{
+
+content:"❤";
+
+position:absolute;
+
+font-size:18rem;
+
+opacity:.04;
+
+right:-40px;
+
+bottom:-40px;
+
+}
+
+/* =====================================================
+   SIGNATURE
+===================================================== */
+
+.signature{
+
+text-align:center;
+
+padding-bottom:180px;
+
+}
+
+.signature h2{
+
+color:#ffffff;
+
+margin-bottom:20px;
+
+}
+
+.signature h1{
+
+font-size:3rem;
+
+margin-bottom:20px;
+
+}
+
+.signature h3{
+
+font-size:1.3rem;
+
+color:#ffd166;
+
+letter-spacing:3px;
+
+}
+
+/* =====================================================
+   FIREWORK CANVAS
+===================================================== */
+
+#fireworks{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+z-index:999;
+
+}
+
+/* =====================================================
+   FLOATING ELEMENTS
+===================================================== */
+
+#particles,
+.sparkles,
+.floating-hearts,
+.stars{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+/* =====================================================
+   GALLERY TITLE
+===================================================== */
+
+.gallery h2{
+
+margin-bottom:70px;
+
+}
+
+.gallery{
+
+text-align:center;
+
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:linear-gradient(var(--pink),var(--red));
+
+border-radius:100px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#ffd166;
+
+}
+
+/* =====================================================
+   LINKS
+===================================================== */
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+/* =====================================================
+   SELECTION
+===================================================== */
+
+::selection{
+
+background:var(--pink);
+
+color:white;
+
+}
+
+/* =====================================================
+   SPACING HELPERS
+===================================================== */
+
+.mt-2{margin-top:20px;}
+.mt-3{margin-top:30px;}
+.mt-4{margin-top:40px;}
+.mt-5{margin-top:50px;}
+
+.text-center{text-align:center;}
+
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+    transition:1s;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+padding:50px;
+
+text-align:center;
+
+color:#aaa;
+
+font-size:.95rem;
+
+background:rgba(255,255,255,.03);
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+/* =====================================================
+   PREMIUM GLOW
+===================================================== */
+
+.gold-glow{
+
+text-shadow:
+0 0 10px #ffd166,
+0 0 20px #ffd166,
+0 0 40px #ffd166;
+
+}
+
+.pink-glow{
+
+text-shadow:
+
+0 0 10px #ff4f8b,
+
+0 0 20px #ff4f8b,
+
+0 0 40px #ff4f8b;
+
+}
+
+/* =====================================================
+   SECTION DIVIDER
+===================================================== */
+
+.section-divider{
+
+width:180px;
+
+height:4px;
+
+margin:30px auto 70px;
+
+border-radius:20px;
+
+background:linear-gradient(
+
+90deg,
+
+transparent,
+
+#ffd166,
+
+#ff4f8b,
+
+transparent
+
+);
+
+}
+
+/* =====================================================
+   GLASS BORDER EFFECT
+===================================================== */
+
+.glass{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.12);
+
+border-radius:25px;
+
+}
+
+/* =====================================================
+   IMAGE SHADOW
+===================================================== */
+
+.gallery-grid img{
+
+box-shadow:
+
+0 10px 30px rgba(0,0,0,.4),
+
+0 0 30px rgba(255,79,139,.15);
+
+}
+/* ======================================================
+   BOOK CONTROLS
+====================================================== */
+
+.book-controls{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+margin-top:40px;
+
+flex-wrap:wrap;
+
+}
+
+.book-controls button{
+
+min-width:180px;
+
+}
+/* =====================================================
+   MUTE BUTTON
+===================================================== */
+
+#muteBtn{
+
+background:linear-gradient(45deg,#ff4f8b,#ff1744);
+
+color:white;
+
+border:none;
+
+box-shadow:0 10px 30px rgba(255,0,80,.4);
+
+transition:.4s;
+
+}
+
+#muteBtn:hover{
+
+transform:scale(1.1);
+
+}

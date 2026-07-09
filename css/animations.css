@@ -1,0 +1,788 @@
+/* ==========================================
+   KEYFRAMES
+========================================== */
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.12);
+    }
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-18px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+@keyframes glow{
+
+0%{
+box-shadow:0 0 15px rgba(255,79,139,.2);
+}
+
+50%{
+box-shadow:
+0 0 40px rgba(255,79,139,.6),
+0 0 80px rgba(255,209,102,.5);
+}
+
+100%{
+box-shadow:0 0 15px rgba(255,79,139,.2);
+}
+
+}
+
+@keyframes shimmer{
+
+0%{
+background-position:-500px;
+}
+
+100%{
+background-position:500px;
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(80px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+@keyframes rotateGift{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+50%{
+
+transform:rotate(8deg);
+
+}
+
+100%{
+
+transform:rotate(0deg);
+
+}
+
+}
+
+@keyframes giftOpen{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:
+scale(1.3)
+rotate(-10deg);
+
+}
+
+100%{
+
+transform:
+scale(.1);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes blowCandle{
+
+0%{
+
+transform:scale(1);
+
+}
+
+100%{
+
+transform:
+scale(1.2)
+rotate(-5deg);
+
+filter:brightness(.8);
+
+}
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero-overlay{
+
+animation:
+
+fadeUp 1.4s ease,
+
+float 5s ease infinite;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+button{
+
+animation:glow 4s infinite;
+
+}
+
+/* ==========================================
+   GIFT
+========================================== */
+
+#giftBox{
+
+animation:
+
+float 4s ease infinite,
+
+rotateGift 8s infinite;
+
+}
+
+/* ==========================================
+   CAKE
+========================================== */
+
+#cake{
+
+animation:
+
+float 5s infinite;
+
+}
+
+/* ==========================================
+   PAGE
+========================================== */
+
+.page{
+
+animation:
+
+fadeUp 1s ease;
+
+transition:.6s;
+
+}
+
+.page:hover{
+
+transform:
+
+rotateX(3deg)
+
+rotateY(-2deg)
+
+translateY(-10px);
+
+}
+
+/* ==========================================
+   GALLERY
+========================================== */
+
+.gallery-grid img{
+
+transition:.5s;
+
+}
+
+.gallery-grid img:hover{
+
+transform:
+
+scale(1.05)
+
+rotate(-2deg);
+
+filter:
+
+brightness(1.1)
+
+contrast(1.05);
+
+}
+
+/* ==========================================
+   HEARTS
+========================================== */
+
+.floating-heart{
+
+position:absolute;
+
+font-size:25px;
+
+animation:
+
+heartFloat linear infinite;
+
+opacity:.7;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:
+
+translateY(100vh)
+
+scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(-120px)
+
+scale(1.2);
+
+opacity:0;
+
+}
+
+}
+
+/* ==========================================
+   SPARKLES
+========================================== */
+
+.spark{
+
+position:absolute;
+
+width:4px;
+
+height:4px;
+
+border-radius:50%;
+
+background:white;
+
+animation:
+
+sparkle 2s infinite;
+
+}
+
+@keyframes sparkle{
+
+0%{
+
+opacity:0;
+
+transform:scale(0);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.5);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:scale(0);
+
+}
+
+}
+
+/* ==========================================
+   STARS
+========================================== */
+
+.star{
+
+position:absolute;
+
+width:3px;
+
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:
+
+twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.2;
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+}
+
+/* ==========================================
+   LETTER
+========================================== */
+
+.letter-box{
+
+animation:
+
+fadeUp 1.5s ease;
+
+}
+
+/* ==========================================
+   SIGNATURE
+========================================== */
+
+.signature{
+
+animation:
+
+fadeUp 2s ease;
+
+}
+
+/* ==========================================
+   WISH CARD
+========================================== */
+
+.wish-card{
+
+transition:.4s;
+
+}
+
+.wish-card:hover{
+
+transform:
+
+translateY(-8px)
+
+scale(1.03);
+
+}
+
+/* ==========================================
+   BLOCKQUOTE
+========================================== */
+
+blockquote{
+
+animation:
+
+fadeUp 1s ease;
+
+}
+
+/* ==========================================
+   LOADER TEXT
+========================================== */
+
+.loader-content{
+
+animation:
+
+pulse 2s infinite;
+
+}
+
+/* ==========================================
+   SCROLL REVEAL
+========================================== */
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* ==========================================
+   GOLD BORDER
+========================================== */
+
+.gold-border{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.gold-border::before{
+
+content:"";
+
+position:absolute;
+
+left:-100%;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,209,102,.5),
+
+transparent
+
+);
+
+animation:
+
+shimmer 5s infinite;
+
+}
+
+/* ==========================================
+   CURSOR GLOW
+========================================== */
+
+.cursor-glow{
+
+position:fixed;
+
+width:20px;
+
+height:20px;
+
+border-radius:50%;
+
+background:#ff4f8b;
+
+pointer-events:none;
+
+filter:blur(10px);
+
+z-index:99999;
+
+}
+
+/* ==========================================
+   BALLOON
+========================================== */
+
+.balloon{
+
+position:absolute;
+
+font-size:50px;
+
+animation:
+
+balloonFloat 12s linear infinite;
+
+}
+
+@keyframes balloonFloat{
+
+0%{
+
+transform:
+
+translateY(100vh);
+
+}
+
+100%{
+
+transform:
+
+translateY(-120vh);
+
+}
+
+}
+/* ======================================================
+   PARTICLES
+====================================================== */
+
+.magic-particle{
+
+position:fixed;
+
+bottom:-50px;
+
+pointer-events:none;
+
+animation:particleFloat linear forwards;
+
+z-index:2;
+
+}
+
+@keyframes particleFloat{
+
+0%{
+
+transform:
+
+translateY(0)
+
+rotate(0deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(-120vh)
+
+rotate(720deg);
+
+opacity:0;
+
+}
+
+}
+
+/* Shooting Star */
+
+.shooting-star{
+
+position:fixed;
+
+width:180px;
+
+height:2px;
+
+background:
+
+linear-gradient(90deg,#fff,transparent);
+
+transform:rotate(-25deg);
+
+animation:shoot 2s linear forwards;
+
+z-index:2;
+
+}
+
+@keyframes shoot{
+
+from{
+
+transform:
+
+translateX(0)
+
+rotate(-25deg);
+
+opacity:1;
+
+}
+
+to{
+
+transform:
+
+translateX(140vw)
+
+translateY(60vh)
+
+rotate(-25deg);
+
+opacity:0;
+
+}
+
+}
+
+/* Butterfly */
+
+.butterfly{
+
+position:fixed;
+
+pointer-events:none;
+
+animation:fly linear forwards;
+
+z-index:3;
+
+}
+
+@keyframes fly{
+
+from{
+
+transform:
+
+translateX(0)
+
+translateY(0);
+
+}
+
+to{
+
+transform:
+
+translateX(120vw)
+
+translateY(-120px);
+
+}
+
+}
+
+/* Orb */
+
+.orb{
+
+position:fixed;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(circle,#ffd166,#ff4f8b);
+
+filter:blur(8px);
+
+opacity:.3;
+
+animation:orbFloat 10s linear forwards;
+
+pointer-events:none;
+
+}
+
+@keyframes orbFloat{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-200px);
+
+opacity:0;
+
+}
+
+}
+
+/* Twinkle Stars */
+
+.twinkle-star{
+
+position:fixed;
+
+width:2px;
+
+height:2px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 3s infinite;
+
+opacity:.5;
+
+}
